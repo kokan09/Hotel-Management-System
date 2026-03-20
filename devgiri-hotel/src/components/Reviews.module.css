@@ -1,0 +1,139 @@
+.overallRating {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  background: var(--cream);
+  padding: 16px 28px;
+  border-radius: var(--radius);
+  margin-top: 16px;
+}
+
+.bigRating {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--maroon);
+  line-height: 1;
+}
+
+.starsRow {
+  font-size: 1.2rem;
+  color: var(--gold);
+  letter-spacing: 2px;
+}
+
+.overallRating p {
+  font-size: 0.82rem;
+  color: var(--gray);
+  margin-top: 2px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.card {
+  background: var(--white);
+  border: 1px solid rgba(0,0,0,0.07);
+  border-radius: var(--radius-lg);
+  padding: 32px 28px;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.featured {
+  background: var(--maroon);
+  border-color: var(--maroon);
+}
+
+.stars {
+  color: var(--gold);
+  font-size: 1.1rem;
+  letter-spacing: 2px;
+}
+
+.text {
+  font-size: 0.92rem;
+  color: var(--gray);
+  line-height: 1.75;
+  font-style: italic;
+  flex: 1;
+}
+
+.featured .text { color: rgba(255,255,255,0.8); }
+
+.reviewer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(0,0,0,0.07);
+}
+
+.featured .reviewer { border-top-color: rgba(255,255,255,0.15); }
+
+.avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--maroon);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.avatarFeatured {
+  background: var(--gold);
+  color: var(--charcoal);
+}
+
+.reviewer strong {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--charcoal);
+}
+
+.featured .reviewer strong { color: var(--white); }
+
+.reviewer span {
+  font-size: 0.78rem;
+  color: var(--gray);
+}
+
+.featured .reviewer span { color: rgba(255,255,255,0.6); }
+
+.tags {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.tag {
+  background: var(--cream);
+  border: 1px solid rgba(139,38,53,0.15);
+  color: var(--maroon);
+  padding: 8px 20px;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+@media (max-width: 900px) {
+  .grid { grid-template-columns: 1fr; max-width: 520px; margin-left: auto; margin-right: auto; }
+}
